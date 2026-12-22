@@ -2,8 +2,9 @@ Welcome to the Sonic and Jade Games.
 
 The APK are on android only.
 
-(iOS,Windows, Mac NOT SUPPORTED. USE HTML
-HTML:https://pixelfork.ai/p/sjdash 
+(iOS,Windows, Mac NOT SUPPORTED. USE HTML!)
 
-Html might not work, sorry! 
+SJDash Game
+HTML:https://pixelfork.ai/p/jadedash
+
 
